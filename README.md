@@ -63,7 +63,7 @@ python -m pip install -r requirements.txt jupyterlab
 python -m jupyterlab Team5_Treasury_VaR.ipynb
 ```
 
-On Windows, activate the environment with `.venv\Scripts\activate`. Access to this private repository requires an authorized GitHub account.
+On Windows, activate the environment with `.venv\Scripts\activate`. This public repository can be viewed and downloaded by anyone.
 
 Select the environment's Python kernel and run all cells in order. The configuration cell controls the sample dates, confidence level, hedge ratios, and windows. Keep the notebook's working directory at the repository root.
 
