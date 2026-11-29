@@ -1,0 +1,49 @@
+TEAM 5 TREASURY VAR PROJECT
+
+Open Team5_Treasury_VaR.ipynb in Jupyter or VS Code and select a Python 3.10+
+kernel. The notebook already contains executed tables and charts for review.
+
+To reproduce the calculations, run all cells in order. If dependencies are
+missing, uncomment and run the installation cell, or run this command in a
+terminal using the same Python environment as your notebook kernel:
+
+python -m pip install -r requirements.txt
+
+Keep the data folder beside the notebook and open the project folder as your
+working directory. The default run uses the supplied raw FRED snapshot and
+requires no data-download connection. Removing the cache or setting
+REFRESH_DATA=True triggers a fresh download. A changed data snapshot may change
+results. The original download URL, timestamp and hash are in data/*source.json.
+
+In Google Colab, upload and unzip the project, open the notebook, and use %cd
+to set the working directory to the extracted Treasury_VaR_Project folder.
+Colab execution was not separately tested. Local execution used Python 3.12.
+
+Team handoff
+
+Data owner: data_audit.csv, clean_yields.csv, yield_changes_bp.csv,
+descriptive_statistics.csv and the first figure.
+
+Portfolio owner: portfolio_exposures.csv, manual_check_examples.csv and the
+component-loss columns in daily_backtest.csv.
+
+Results owner: model_summary.csv and daily_backtest.csv. Compare models within
+the same hedge ratio. Breach rates are fractions, so 0.01 means 1%.
+
+Stress-testing owner: stress_summary.csv, largest_loss_case.csv and figures
+04 and 05. model_summary.csv includes both estimation windows on the same dates.
+
+Integration owner: notebook explanations, generated results, data_dictionary.csv
+and run_manifest.json. All CSV files can be opened in Excel. Figures are PNGs.
+
+Model scope
+
+Daily fixed-DV01 hypothetical loss, 99% one-day VaR, 2015-2025 yields,
+0%, 50%, 90% parallel hedges, 250/500 observation windows.
+The calibrated single-factor model uses OLS with an intercept and deliberately
+omits the regression residual from simulated shocks, as explained in the
+proposal and notebook. Conclusions about that model apply to this specification.
+Full bond repricing, convexity, carry and trading costs are outside this design.
+
+Generated outputs are overwritten when you rerun the notebook. Its configuration
+cell controls the sample and models. Record any changes in the team's report.

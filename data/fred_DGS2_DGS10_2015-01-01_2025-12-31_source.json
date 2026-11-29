@@ -1,0 +1,6 @@
+{
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2%2CDGS10&cosd=2015-01-01&coed=2025-12-31",
+  "retrieved_utc": "2026-11-21T17:00:02.408741+00:00",
+  "sha256": "8ab9ba8071d897f2c3bbbf3d8d177899318d908de675f5ad7239ff5eb5d6e15a",
+  "provider": "Federal Reserve Board H.15 via FRED"
+}

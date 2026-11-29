@@ -1,0 +1,4 @@
+﻿scenario,dy2_bp,dy10_bp,loss_at_90pct_hedge_usd
+Both +10bp,10,10,1000.0
+"2Y +10bp, 10Y flat",10,0,10000.0
+"2Y +10bp, 10Y +5bp",10,5,5500.0

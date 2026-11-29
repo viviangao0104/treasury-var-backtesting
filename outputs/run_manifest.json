@@ -1,0 +1,39 @@
+{
+  "run_utc": "2026-11-21T17:00:40.041942+00:00",
+  "source": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2%2CDGS10&cosd=2015-01-01&coed=2025-12-31",
+    "retrieved_utc": "2026-11-21T17:00:02.408741+00:00",
+    "sha256": "8ab9ba8071d897f2c3bbbf3d8d177899318d908de675f5ad7239ff5eb5d6e15a",
+    "provider": "Federal Reserve Board H.15 via FRED"
+  },
+  "configuration": {
+    "start_date": "2015-01-01",
+    "end_date": "2025-12-31",
+    "confidence": 0.99,
+    "long_dv01": 1000.0,
+    "hedge_ratios": [
+      0.0,
+      0.5,
+      0.9
+    ],
+    "windows": [
+      250,
+      500
+    ],
+    "main_window": 500,
+    "case_hedge": 0.9,
+    "quantile_method": "linear",
+    "ols_intercept": true
+  },
+  "out_of_sample_start": "2017-01-03",
+  "out_of_sample_end": "2025-12-31",
+  "test_dates_per_configuration": 2249,
+  "python": "3.12.14",
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "matplotlib": "3.11.2",
+    "scipy": "1.18.1",
+    "requests": "2.34.2"
+  }
+}

@@ -1,0 +1,14 @@
+﻿field,meaning
+date,Date on which the hypothetical loss occurs
+forecast_asof,Last yield-change observation used to forecast that loss
+window,Number of historical yield-change observations used
+train_start / train_end,First and last shock dates in the estimation sample
+hedge_ratio,Fraction of 2Y parallel DV01 offset by the 10Y short
+model,Scenario construction method
+dy2_bp / dy10_bp,Observed change in yield in basis points
+loss_2y_usd / loss_10y_usd,Signed component losses; negative means a gain
+loss_usd / pnl_usd,"Net loss / its negative, the profit and loss"
+var_usd,Forecast upper loss quantile in USD
+breach,True when loss_usd is strictly greater than var_usd
+exceedance_usd,"max(loss_usd - var_usd, 0)"
+pinball_loss_usd,Quantile forecast loss score; lower is better
